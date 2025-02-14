@@ -1,4 +1,4 @@
-# Wiki: Enhanced Map Tool
+# Introduction
 This tool allows Arma Reforger modders to **easily create much improved paper maps** for their terrains.
 
 > [!NOTE]
