@@ -11,7 +11,7 @@ Features:
 >
 > **Example:** Satmap created using the [Seamless Satmap Tool](https://github.com/Til-Weimann/tilw-terrain-tools/)
 
-![al](https://github.com/user-attachments/assets/c971efcd-591c-462d-965c-fef3875b870d)
+![sst](https://github.com/user-attachments/assets/97fb869e-38ea-424b-9ce8-8925dada4ed7)
 
 # Usage
 
