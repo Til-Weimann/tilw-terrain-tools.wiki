@@ -22,7 +22,7 @@ Features:
 4. If you are using any custom terrain materials, go browse to them, open the folder in Windows Explorer (right click) and copy these .emat files (including any custom textures they may point to, as PNG or JPG) into SeamlessSatmapTool/data/.
 5. Run SeamlessSatmapTool/requirements.bat to install required Python packages (you of course also need to have Python if you don't have it yet).
 6. You should now be ready to run generate.py - it will prompt you for terrain dimensions in meters, you can look these up in the Terrain Tools "Info & Diags" tab under Heightmap, Total Size.
-7. If you did everything correctly, the tool should generate a satmap and save it as SeamlessSatmapTool/RESULT.png. When importing it, as usual make sure to tick the sRGB option.
+7. If you did everything correctly, the tool should generate a satmap and save it as SeamlessSatmapTool/RESULT.png. When importing it, as usual make sure "Linear Colorspace" is not ticked.
 
 # Q&A
 
