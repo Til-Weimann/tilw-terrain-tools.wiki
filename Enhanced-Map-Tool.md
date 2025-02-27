@@ -38,6 +38,7 @@ You do need the gdaldem.exe application, however you can also install gdal / gda
 > My trees were not plotted correctly, or the water level is weird.
 
 Make sure your terrain is located at the 0 0 0 coordinate. If it's not, either fix that or use the terrain-coords option in the config.
+Specifically vegetation offset can also happen when cell-size was not set correctly.
 
 > Can I customize the map somehow?
 
