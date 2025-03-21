@@ -23,7 +23,7 @@ This tool allows Arma Reforger modders to **easily create much improved paper ma
 8. Switch back the the Terrain Tools main tab, and click "Export Heightmap" after selecting "Modified" instead of "Base" on the right of the button. Save it specifically as "hm.png" in the **data subfolder** of the EnhancedMapTool folder.
 9. Go into the data subfolder using Windows Explorer, click into the right side of the top file path bar and copy the folder path.
 10. Switch back to the Workbench and find the Tree Export tool, it has a pine tree icon. Paste the copied data path into the tool options, and click Export in the bottom. This will export tree positions to the data folder.
-11. Run the requirements.bat file, it will make sure you have all necessary Python dependencies (you of course also need Python if you don't have it yet).
+11. Run the requirements.bat file, it will make sure you have all necessary Python dependencies, wait until it's finished then close it. You of course need to install Python before if you don't have it yet.
 12. You should now be good to run the generate.py script from the EnhancedMapTool folder. It will create a RESULT.png file, which is the map texture - you can rename it to something else, like the name of your terrain.
 13. Import the PNG into the Workbench, the standard path is UI/Textures/Map/worlds/.
 14. Open the imported EDDS texture, go into the import settings on the right and change "Color Space" to "To SRGB", then hit "Reimport Resource (PC)" in the top.
@@ -47,6 +47,10 @@ Yes, the conf.yml file has extra parameters that allow you to make some adjustme
 > The python script doesn't run correctly, but automatically closes before I can see what's wrong.
 
 In the folder, click the top bar like when copying the file path, type "cmd", press enter. Now enter "generate.py" to run the script. This way, the window will always stay open and allow you to read any errors.
+
+> The requirements.bat script displays this error: 'pip' is not regognized as an internal or external command
+
+Make sure you to tick "Add Python to environment variables" when installing Python.
 
 > I need help with my general Python setup, I can't get it to work.
 
