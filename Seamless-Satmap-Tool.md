@@ -20,7 +20,7 @@ Features:
 3. Open your terrain, and go into the Terrain Tools "Paint" tab. In the bottom, change the export folder to SeamlessSatmapTool/masks/, then hit export.
 4. While you're there, switch to the TTs "Info & Diags" tab and note down what it says after "Total Size" under "Heightmap".
 4. If you are using any custom terrain materials, go browse to them, open the folder in Windows Explorer (right click) and copy these .emat files (including any custom textures they may point to, as PNG or JPG) into SeamlessSatmapTool/data/.
-5. Run SeamlessSatmapTool/requirements.bat to install required Python packages (you of course also need to have Python if you don't have it yet).
+5. Run SeamlessSatmapTool/requirements.bat to install required Python packages, wait until it's finished then close it. You of course need to install Python before if you don't have it yet.
 6. You should now be ready to run generate.py - it will prompt you for terrain dimensions in meters, you can look these up in the Terrain Tools "Info & Diags" tab under Heightmap, Total Size.
 7. If you did everything correctly, the tool should generate a satmap and save it as SeamlessSatmapTool/RESULT.png. When importing it, as usual make sure "Linear Colorspace" is not ticked.
 
@@ -41,6 +41,10 @@ A third issue potential issue could be that a material references a texture by a
 > The python script doesn't run correctly, but automatically closes before I can see what's wrong.
 
 In the folder, click the top bar like when copying the file path, type "cmd", press enter. Now enter "generate.py" to run the script. This way, the window will always stay open and allow you to read any errors.
+
+> The requirements.bat script displays this error: 'pip' is not regognized as an internal or external command
+
+Make sure you to tick "Add Python to environment variables" when installing Python.
 
 > I need help with my general Python setup, I can't get it to work.
 
