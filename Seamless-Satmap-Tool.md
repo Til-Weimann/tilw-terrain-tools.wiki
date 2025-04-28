@@ -44,7 +44,7 @@ In the folder, click the top bar like when copying the file path, type "cmd", pr
 
 > The requirements.bat script displays this error: 'pip' is not regognized as an internal or external command
 
-Make sure you to tick "Add Python to environment variables" when installing Python. If you forgot to do this, you can also still modify your existing installation using the installer.
+You probably did not tick "Add Python to environment variables" when installing Python. Simply modify your existing installation by re-running the installer.
 
 > I need help with my general Python setup, I can't get it to work.
 
