@@ -7,7 +7,7 @@ Features:
 - **No blending artifacts** (the other satmap tool has them)
 
 > [!NOTE]
-> If this tool helped you, please consider linking it in your mod description, so others can find out about it.
+> If this tool helped you, consider linking it in your mod description, so others can find out about it.
 >
 > **Example:** Satmap created using the [Seamless Satmap Tool](https://github.com/Til-Weimann/tilw-terrain-tools/)
 
