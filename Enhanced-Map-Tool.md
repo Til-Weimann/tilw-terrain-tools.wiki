@@ -35,7 +35,7 @@ This tool allows Arma Reforger modders to **easily create much improved paper ma
 
 You do need the gdaldem.exe application, however you can also install gdal / gdaldem via the [OSGeo4W installer](https://trac.osgeo.org/osgeo4w/) (or from [other distributors](https://gdal.org/en/stable/download.html#binaries)) if you don't want QGIS.
 
-> My trees were not plotted correctly, or the water level is weird.
+> My trees were not plotted correctly, or the water level is too low or high.
 
 Make sure your terrain is located at the 0 0 0 coordinate. If it's not, either fix that or use the terrain-coords option in the config.
 Specifically vegetation offset can also happen when cell-size was not set correctly.
@@ -47,6 +47,10 @@ Yes, the conf.yml file has extra parameters that allow you to make some adjustme
 > The python script doesn't run correctly, but automatically closes before I can see what's wrong.
 
 In the folder, click the top bar like when copying the file path, type "cmd", press enter. Now enter "generate.py" to run the script. This way, the window will always stay open and allow you to read any errors.
+
+> Ingame, the map looks brighter / has less contrast than the generated image outside of the Workbench.
+
+Most likely, you forgot Step 14 or did not do it correctly.
 
 > The requirements.bat script displays this error: 'pip' is not regognized as an internal or external command
 
