@@ -44,13 +44,13 @@ Specifically vegetation offset can also happen when cell-size was not set correc
 
 Yes, the conf.yml file has extra parameters that allow you to make some adjustments.
 
+> Ingame, the map looks brighter / has less contrast than the generated image outside of the Workbench.
+
+Most likely, you missed step 14 or did it incorrectly.
+
 > The python script doesn't run correctly, but automatically closes before I can see what's wrong.
 
 In the folder, click the top bar like when copying the file path, type "cmd", press enter. Now enter "generate.py" to run the script. This way, the window will always stay open and allow you to read any errors.
-
-> Ingame, the map looks brighter / has less contrast than the generated image outside of the Workbench.
-
-Most likely, you forgot Step 14 or did not do it correctly.
 
 > The requirements.bat script displays this error: 'pip' is not regognized as an internal or external command
 
