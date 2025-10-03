@@ -12,7 +12,7 @@ This tool allows Arma Reforger modders to **easily create much improved paper ma
 
 1. Click the green "<> Code" button in the top right of this repository, and select "Download ZIP".
 2. From the ZIPs tilw-terrain-tools-main folder, extract the "EnhancedMapsTool" folder to a place of your liking.
-3. The tool needs the GDALDEM application to work, it is included in QGIS (bin subfolder). If you don't have it yet, either [download QGIS](https://qgis.org/download/) or just GDAL via the [OSGeo4W installer](https://trac.osgeo.org/osgeo4w/).
+3. The tool needs the GDALDEM application to work, it is included in QGIS (bin subfolder). If you don't have it yet, either [install QGIS](https://qgis.org/download/) or download just GDAL from a [separate distributor](https://gdal.org/en/stable/download.html#binaries).
 4. Open conf.yml from the EnhancedMapTool folder with a text editor, and paste the path to gdaldem.exe so the tool can find it.
 5. Download the [Enhanced Maps](https://reforger.armaplatform.com/workshop/644B042109700804-EnhancedMaps) mod from the Workshop.
 6. Add the mod as a project to the Workbench launcher. Right click your terrain mod, select "Open with Addons", choose Enhanced Maps and open.
