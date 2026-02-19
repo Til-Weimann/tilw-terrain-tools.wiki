@@ -48,7 +48,7 @@ You probably did not tick "Add Python to environment variables" when installing 
 
 > Running generate.py displays a syntax error for the line "match param_name:"
 
-In this case, you need to update your Python installation. The "match" statement was introduced in 2021 with version 3.10.
+In this case, you need to update your Python installation. The "match" statement was introduced in 2021 with version 3.10, older versions will not be able to run the script.
 
 > I need help with my general Python setup, I can't get it to work.
 
