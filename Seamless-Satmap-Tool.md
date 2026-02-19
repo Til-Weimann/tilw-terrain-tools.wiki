@@ -46,6 +46,10 @@ In the folder, click the top bar like when copying the file path, type "cmd", pr
 
 You probably did not tick "Add Python to environment variables" when installing Python. Simply modify your existing installation by re-running the installer.
 
+> Running generate.py displays a syntax error for the line "match param_name:"
+
+In this case, you need to update your Python installation. The "match" statement was introduced in 2021 with version 3.10.
+
 > I need help with my general Python setup, I can't get it to work.
 
 I'll gladly help with things related to the actual script, but I will not help you with installing Python, use your favorite search engine for this.
